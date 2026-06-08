@@ -1,16 +1,59 @@
-## Hi there 👋
+# 👋 Hi, I'm Gulrez Siddiqui
 
-<!--
-**gulrez4c/gulrez4c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Web Developer & Founder of WebzAPI.com
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a Full Stack Web Developer focused on building secure and practical web applications.  
+My work mainly includes backend systems, APIs, payment integrations, and business automation tools.
+
+---
+
+## Skills
+
+- PHP & Laravel
+- MySQL Database Design
+- REST API Development
+- Payment Gateway Integration
+- Wallet & Transaction Systems
+- Admin Panels & Dashboards
+- Authentication Systems (OTP, JWT)
+- Linux Hosting & Server Management
+
+---
+
+## What I Build
+
+- Business Automation Systems
+- Wallet & Finance Platforms
+- ERP & CRM Solutions
+- Custom Admin Dashboards
+- API-based Applications
+- Payment Processing Systems
+
+---
+
+## Projects
+
+- WebzAPI.com (Founder & Developer)
+- Wallet Management System
+- Admin Dashboard System
+- School ERP System
+- Payment Integration Systems
+
+---
+
+## Contact
+
+- 🌐 https://webzapi.com  
+- 📧 hello@webzapi.com  
+- 🔗 github.com/gulrez4c  
+- 🔗 linkedin.com/in/gulrezsiddiqui  
+
+---
+
+## Note
+
+I prefer building real-world systems that solve business problems.
